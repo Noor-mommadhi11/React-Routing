@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/static/css/main.bedb20a6.css",
+    "main.js": "/static/js/main.f168359b.js",
+    "static/media/home3.avif": "/static/media/home3.cf49392af7a8cec4f538.avif",
+    "static/media/about.avif": "/static/media/about.6df8f311c19e3dab4373.avif",
+    "index.html": "/index.html",
+    "main.bedb20a6.css.map": "/static/css/main.bedb20a6.css.map",
+    "main.f168359b.js.map": "/static/js/main.f168359b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bedb20a6.css",
+    "static/js/main.f168359b.js"
+  ]
+}
